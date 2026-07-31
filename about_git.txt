@@ -1,4 +1,4 @@
-hi this is the first text file of the very first git file.
+Hi, this is the first text file of the very first git file.
 here i will write something about git.
 Git is an open source cloud based source control management or SCM tool .
 With git we can manage the changes to a file over the course of time and also
